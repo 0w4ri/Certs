@@ -1,0 +1,23 @@
+# Zugangsdaten und Schlüssel
+*.ovpn
+*.pem
+*.key
+*.pfx
+.env
+.env.*
+secrets*
+*credentials*
+
+# Lab-Artefakte und Mitschnitte
+*.pcap
+*.pcapng
+*.zip
+loot/
+flags/
+
+# Betriebssystem und Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
