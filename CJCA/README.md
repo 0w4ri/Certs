@@ -32,13 +32,13 @@ Laut Zertifikatsseite deckt die Prüfung unter anderem ab:
 Welches Modul zu welchem Themenfeld beiträgt, steht (als eigene Einschätzung) in [MODULES.md](MODULES.md).
 
 ## Zugang und Plan
-- **Jetzt:** Free-Account (F2P). Laut Academy-FAQ reichen die Startcubes für die Fundamental-Module, Easy- und Medium-Module brauchen Cubes oder ein Abo. Free-Nutzer bekommen einen Pwnbox-Start pro Tag mit zwei Stunden Laufzeit.
+- **Jetzt:** Free-Account. Im eigenen Account (Stand 2026-12-05) sind 13 der 20 Module Tier 0 und kostenlos freigeschaltet; 7 Module brauchen Cubes (Tier I: 50, Tier II: 100). Details und Liste in [STATUS.md](STATUS.md#zugang--stand-im-eigenen-account-2026-12-05). Free-Nutzer bekommen laut FAQ einen Pwnbox-Start pro Tag mit zwei Stunden Laufzeit.
 - **Später:** Monatsplan für alles, was im Free-Zugang nicht möglich ist, und für die Prüfung.
 - Reihenfolge-Empfehlung und Prüfpunkte: [STATUS.md](STATUS.md)
 
 ## Module
 
-Reihenfolge wie im Pfad. Die Abschnitte stehen als Lern-Checkliste in der README des jeweiligen Moduls.
+Reihenfolge wie im Pfad. Die Abschnitte stehen als Lern-Checkliste in der README des jeweiligen Moduls; für die 13 freigeschalteten Module sind dort auch Notizen (Kernaussagen, Begriffe, Befehle) vorbereitet. Tier und Fortschritt je Modul: [STATUS.md](STATUS.md). Die Abbildungen in `modules/*/img/` sind eigene Darstellungen (SVG), keine Grafiken der Academy. Alles zusammen als Abendlektüre: [CJCA-Lernskript.pdf](CJCA-Lernskript.pdf).
 
 | # | Modul | Level | Typ | Abschnitte |
 |---|---|---|---|---|
